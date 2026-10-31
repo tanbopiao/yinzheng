@@ -29,6 +29,10 @@ jobs:
           python3 scripts/gen_manifest.py
           python3 scripts/gate.py
 
+      - name: 独立验证器自测（不触网）
+        run: |
+          python3 scripts/verifier.py selftest
+
       - name: 冒烟测试 - 自治闭环轻演示
         run: |
           python3 scripts/demo_closed_loop.py "CI 冒烟测试任务"

@@ -8,13 +8,14 @@ import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SKIP_DIRS = {".git", "__pycache__", ".github", ".gitcode", "outputs"}
+SKIP_DIRS = {".git", "__pycache__", ".github", ".gitcode", "outputs", "verification"}
 SKIP_FILES = {"MANIFEST.sha256", ".ms_upload_cache"}
 # 运行时会变化的资产，不纳入 sha256 基准
 SKIP_RUNTIME = {
     "assets/ledger.json",
     "assets/adaptive_ledger.json",
     "assets/agent_memory.json",
+    "assets/verifier_events.jsonl",
 }
 
 

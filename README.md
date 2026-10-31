@@ -97,6 +97,19 @@ python3 scripts/gen_manifest.py && python3 scripts/gate.py
 四道关：**sha256 逐文件校验 / dry-run 预检 / 写后回读复算 / doctor 体检**。
 全部通过才会放行——任何篡改在构建期暴露。
 
+独立验证器（TASK-VERIFIER-001，MVP）另设两通道：
+
+```bash
+python3 scripts/verifier.py selftest    # 本地自测（不触网）
+python3 scripts/verifier.py verify      # 哈希通道：manifest+merkle+链条
+python3 scripts/verifier.py spotcheck   # 语义抽检：生成核验请求束
+python3 scripts/verifier.py submit <bundle.json>   # 提交共享大脑评审单
+python3 scripts/verifier.py writeback <result.json> # 裁决回写（只追加）
+```
+
+证据链：哈希校验(自动) → 语义抽检(请求束) → 人工终审(裁决人) → 结论固化(回写)。
+诚实边界：抽检≠全量语义证明，详见 [独立验证器MVP说明](docs/独立验证器MVP说明.md)。
+
 ## 文档导航
 
 | 文档 | 说明 |
@@ -108,6 +121,7 @@ python3 scripts/gen_manifest.py && python3 scripts/gate.py
 | [大赛规则速查](docs/openJiuwen大赛规则速查.md) | 赛程/评审/奖项/提交通道 |
 | [闭环时序图](docs/闭环时序图.md) | 单次闭环时序 |
 | [证据索引表](docs/证据索引表.md) | 每条判定的实证依据 |
+| [独立验证器MVP说明](docs/独立验证器MVP说明.md) | 双通道证据链 + 能力分级 + 诚实边界 |
 | [架构设计方案](docs/架构设计方案_规枢.md) | 模块划分与技术选型 |
 | [里程碑甘特图](docs/里程碑甘特图.md) | 排期计划 |
 
@@ -130,13 +144,16 @@ python3 scripts/gen_manifest.py && python3 scripts/gate.py
 │   ├── demo_closed_loop.py         ← 闭环+锁档演示（零依赖）
 │   ├── app.py                      ← FastAPI 在线服务
 │   ├── gate.py / gen_manifest.py   ← CI 门禁
+│   ├── verifier.py                 ← 独立验证器 MVP（哈希+语义抽检+回写）
 │   ├── push_to_modelscope.py
 │   ├── run_demo.sh / run_server.sh
 │   └── requirements.txt
 ├── assets/
 │   ├── adaptive_ledger.json        ← 演进锁档账本
 │   ├── ledger.json                 ← 闭环锁档账本
-│   └── agent_memory.json           ← 经验记忆库
+│   ├── agent_memory.json           ← 经验记忆库
+│   └── verifier_events.jsonl       ← 验证事件账本（只追加，运行时）
+├── verification/outbox/            ← 语义抽检请求束（运行时产物）
 ├── .github/workflows/ci.yml
 └── .gitcode/workflows/ci.yml
 ```

@@ -1,0 +1,1 @@
+{"ts": "2026-10-31T22:50:47+08:00", "event": "SPOTCHECK_SUBMITTED", "bundle_id": "VERITY-BUNDLE-20261031-224914", "pr_iid": 51, "verdicts": [], "note": "bundle_sha256=54dbe52adc7566a216639d6c0057e0e3650567be8e529cc009bda35c8a679176; 请求数=1; 共享大脑评审单PR#51待人工终审; 哈希通道结论=INTACT(不构成内容正确性背书)", "by": "loomy-office-001"}
