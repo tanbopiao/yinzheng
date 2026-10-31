@@ -1,0 +1,21 @@
+{
+  "data": [
+  {
+    "seq": 1,
+    "task_id": "TC-20261031193630",
+    "root_hash": "3a6de526b5f9390936e278774a72bd0d3a83ee296d7c19d137ec8bf7849e5e91",
+    "leaves": [
+      "45ad0a7e62578d17781317c12cac5a9b8a5f9b4c7863aa28a0cd5e9ff31097b5",
+      "a725eaa7cec7c55880740b8ddee6847410a43370d279dd1b916db168c5af5dc2",
+      "ec9d23627cb3b29fb0a1fa0dc673bfcecadd18b28c8739064ba74ce07644c12a",
+      "f9b4e7d47aa7c1741ed571c44a27466aa68f6b3d795b1f075c0e224c59faeeb9",
+      "6c7f1b9424414e8285ff13a647daed696c69cde05788b989025688b7a6d6bfbf",
+      "96087ef6c8dcd6de8f4ff1be0c3166de07189a3b21aeaaacaa175d941abc3ca1",
+      "565339bc4d33d72817b583024112eb7f5cdf3e5eef0252d6ec1b9c9a94e12bb3"
+    ],
+    "prev_root": "901131d838b17aac0f7885b81e03cbdc9f5157a00343d30ab22083685ed1416a",
+    "timestamp": "2026-10-31T19:36:30.389134+08:00"
+  }
+],
+  "_ai_notice": "内容由AI生成"
+}

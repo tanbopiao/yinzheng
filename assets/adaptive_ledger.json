@@ -1,0 +1,21 @@
+{
+  "data": [
+  {
+    "seq": 1,
+    "memory_used": false,
+    "score": 0.5,
+    "root_hash": "679102780ba597783af0cef7eb838ebcdb6f980be75a4d119e65767c8b99c88f",
+    "prev_root": "901131d838b17aac0f7885b81e03cbdc9f5157a00343d30ab22083685ed1416a",
+    "ts": "2026-10-31T19:36:29.699900+08:00"
+  },
+  {
+    "seq": 2,
+    "memory_used": true,
+    "score": 1.0,
+    "root_hash": "f90472defa0584f0747b5e4bfbc4616d9a094b8bb4e094358fdb2402b50fb198",
+    "prev_root": "679102780ba597783af0cef7eb838ebcdb6f980be75a4d119e65767c8b99c88f",
+    "ts": "2026-10-31T19:36:29.733311+08:00"
+  }
+],
+  "_ai_notice": "内容由AI生成"
+}

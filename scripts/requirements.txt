@@ -1,0 +1,8 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+
+# 注：轻闭环 demo_closed_loop.py 仅用标准库，零依赖；
+# 在线服务 app.py 需要以上两个包。
+# 若需扩展为完整参赛应用（FAISS + SQLite），参考架构设计方案 §二技术选型。
+
+内容由AI生成
