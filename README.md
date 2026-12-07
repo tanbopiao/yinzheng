@@ -187,3 +187,16 @@ Apache License 2.0 ｜ 参赛作品均为开源
 *—— 参赛者：谭伯漂（个人开发者） ｜ 首届 openJiuwen 智能体创新大赛 ｜ 场景方向：办公 ——*
 
 内容由AI生成
+
+<!-- PORTAL:START (auto portal links, do not remove) -->
+
+---
+
+<p align="center">
+  🌐 <a href="https://www.huodouai.com">火斗云智 AIOS · 官网</a> ｜
+  🧩 <a href="https://www.modelscope.cn/profile/zongyuanroot">魔搭 · ModelScope</a> ｜
+  🧭 <a href="https://github.com/tanbopiao#从这里开始--start-here">更多作品 · 门面导航</a>
+</p>
+
+<p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by YUANSHU</sub></p>
+<!-- PORTAL:END -->
