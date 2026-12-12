@@ -1,4 +1,5 @@
 ---
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 AIGC:
   Label: "1"
   ContentProducer: 001191340100MA8QP9WJ5400000
@@ -200,3 +201,15 @@ Apache License 2.0 ｜ 参赛作品均为开源
 
 <p align="center"><sub>Portal links auto-appended · 只增不覆盖 · Powered by 火斗云智AIOS</sub></p>
 <!-- PORTAL:END -->
+
+
+## FAQ
+
+**What is yinzheng?**
+印证 · 交付确权智能体 (yinzheng) — AIGC: Label: "1" ContentProducer: 001191340100MA8QP9WJ5400000 ProduceID: d1417141-5ba7-41ca-a518-4435341ba608:art_3a31de. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
